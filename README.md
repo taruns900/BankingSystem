@@ -21,7 +21,7 @@ The Banking System is a Java Swing application that simulates basic banking oper
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/banking-system.git
+   git clone https://github.com/taruns900/banking-system.git
    cd banking-system
    
    ```
